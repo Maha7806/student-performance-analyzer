@@ -1,0 +1,31 @@
+{
+    "student_count": 500,
+    "overall_average": 60.19,
+    "attendance_average_correlation": 0.423,
+    "department_mean_marks": {
+        "Mechanical": 61.84,
+        "ECE": 61.61,
+        "CS": 59.45,
+        "IT": 59.37,
+        "Commerce": 59.19
+    },
+    "subject_mean_marks": {
+        "Statistics": 55.5,
+        "Math": 57.38,
+        "DBMS": 61.05,
+        "Python": 62.77,
+        "English": 64.24
+    },
+    "internet_access_summary": {
+        "No": {
+            "Student_Count": 88,
+            "Mean_Average": 57.24
+        },
+        "Yes": {
+            "Student_Count": 412,
+            "Mean_Average": 60.82
+        }
+    },
+    "at_risk_count": 49,
+    "at_risk_pct": 9.8
+}
